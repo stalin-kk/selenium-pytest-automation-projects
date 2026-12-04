@@ -1,0 +1,5 @@
+pytest
+selenium
+python-dotenv
+pytest-html
+pytest-xdist
